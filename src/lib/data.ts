@@ -1,0 +1,295 @@
+// Central content config. Update CONTACT below with real links once available.
+
+export const CONTACT = {
+  name: "Abinash Ray",
+  email: "abinash.ray@example.com", // TODO: replace with real email
+  phone: "+91 00000 00000", // TODO: replace with real phone number
+  linkedin: "https://linkedin.com/in/abinash-ray", // TODO: replace with real LinkedIn URL
+  github: "https://github.com/abinashray", // TODO: replace with real GitHub URL
+};
+
+export const PORTRAIT_SRC = "/portrait.jpg"; // TODO: drop your photo into /public/portrait.jpg
+
+export const PROFILE = {
+  name: "Abinash Ray",
+  degree: "B.Tech, Computer Science Engineering (AIML)",
+  university: "Sister Nivedita University",
+  destination: "Sichuan Information Vocational Technology College (SVCIT), China",
+  focus: "Internet of Things",
+};
+
+export type JourneyChapter = {
+  id: string;
+  year: string;
+  kicker: string;
+  title: string;
+  body: string[];
+  message: string;
+};
+
+export const JOURNEY: JourneyChapter[] = [
+  {
+    id: "chapter-01",
+    year: "2024",
+    kicker: "Chapter 01",
+    title: "Started Engineering",
+    body: [
+      "Began B.Tech in Computer Science Engineering (AIML) at Sister Nivedita University.",
+      "Attended multiple Web3 events and Women in Tech events to widen technical perspective early.",
+      "Selected for the Smart India Hackathon 2024 Grand Finale — Problem Statement 1719 — building a monitoring system for classroom sessions in skill training programs.",
+      "Travelled to Srinagar to compete at the SIH Grand Finale.",
+    ],
+    message: "Started early.",
+  },
+  {
+    id: "chapter-02",
+    year: "2025",
+    kicker: "Chapter 02",
+    title: "Building Real Solutions",
+    body: [
+      "Participated in TechExpo at IIT Guwahati.",
+      "Built AI SoilBuddy — a budget-friendly autonomous rover for farmers, combining sensors and AI for real-time soil intelligence.",
+      "Selected Top 10 among nearly 2,000 participants.",
+    ],
+    message: "Building technology that solves real-world problems.",
+  },
+  {
+    id: "chapter-03",
+    year: "2025",
+    kicker: "Chapter 03",
+    title: "Growth Through Community",
+    body: [
+      "Selected for MumbaiHacks, working alongside hundreds of builders from across the country.",
+      "Built new connections and expanded engineering perspective — including a meeting with Finance With Sharan.",
+    ],
+    message: "Growth through community.",
+  },
+  {
+    id: "chapter-04",
+    year: "2026",
+    kicker: "Chapter 04",
+    title: "Taking Engineering Global",
+    body: [
+      "Selected for the Official Student Exchange Program at Sichuan Information Vocational Technology College (SVCIT), China.",
+      "Program focus: Internet of Things.",
+      "Accommodation, meals, and local transportation are already sponsored by the host university.",
+      "The remaining requirement is international travel — the reason this page exists.",
+    ],
+    message: "Taking engineering global.",
+  },
+];
+
+export type Project = {
+  id: string;
+  name: string;
+  tag: string;
+  year: string;
+  summary: string;
+  details: string[];
+  status: "shipped" | "recognized" | "upcoming";
+};
+
+export const PROJECTS: Project[] = [
+  {
+    id: "ai-soilbuddy",
+    name: "AI SoilBuddy",
+    tag: "AgriTech · Robotics",
+    year: "2025",
+    summary:
+      "A budget-friendly autonomous rover that gives farmers real-time soil intelligence using sensors and on-device AI.",
+    details: [
+      "Sensor fusion for soil moisture, nutrient, and pH readings",
+      "AI-driven recommendations for irrigation and crop planning",
+      "Designed for low-cost deployment in resource-constrained farms",
+      "Selected Top 10 among nearly 2,000 participants at TechExpo, IIT Guwahati",
+    ],
+    status: "recognized",
+  },
+  {
+    id: "sih-monitoring-system",
+    name: "Classroom Session Monitor",
+    tag: "EdTech · SIH 2024",
+    year: "2024",
+    summary:
+      "A monitoring system for classroom sessions in skill training programs, built for Smart India Hackathon Problem Statement 1719.",
+    details: [
+      "Built for the SIH 2024 Grand Finale in Srinagar",
+      "Focused on real-time session tracking and engagement signals for trainers",
+      "One of the selected finalist teams nationwide",
+    ],
+    status: "shipped",
+  },
+  {
+    id: "iot-china",
+    name: "Next: IoT Systems in China",
+    tag: "IoT · In Progress",
+    year: "2026",
+    summary:
+      "The next chapter — applying an IoT specialization at SVCIT to build systems that connect hardware, data, and intelligence at scale.",
+    details: [
+      "Coursework and lab work focused on Internet of Things architecture",
+      "Exposure to Chinese hardware manufacturing and IoT ecosystems",
+      "Findings and prototypes will be shared with partners post-program",
+    ],
+    status: "upcoming",
+  },
+];
+
+export type Achievement = {
+  id: string;
+  date: string;
+  title: string;
+  description: string;
+};
+
+export const ACHIEVEMENTS: Achievement[] = [
+  {
+    id: "sih-2024",
+    date: "2024",
+    title: "SIH 2024 Grand Finalist",
+    description:
+      "Selected for the Smart India Hackathon Grand Finale (Problem Statement 1719) and travelled to Srinagar to compete on a national stage.",
+  },
+  {
+    id: "techexpo-2025",
+    date: "2025",
+    title: "Top 10 at TechExpo, IIT Guwahati",
+    description:
+      "AI SoilBuddy placed Top 10 among nearly 2,000 participants for its approach to affordable, AI-driven farming technology.",
+  },
+  {
+    id: "mumbaihacks-2025",
+    date: "2025",
+    title: "Selected for MumbaiHacks",
+    description:
+      "Built alongside hundreds of engineers and founders, expanding both technical range and professional network.",
+  },
+  {
+    id: "exchange-2026",
+    date: "2026",
+    title: "Selected for International Exchange — SVCIT, China",
+    description:
+      "Selected for the official student exchange program with a specialization in Internet of Things, fully backed for accommodation, meals, and local transport.",
+  },
+];
+
+export type BudgetItem = {
+  label: string;
+  amount: number;
+  description: string;
+};
+
+export const BUDGET_NEEDED: BudgetItem[] = [
+  { label: "Flights", amount: 55000, description: "Round-trip international airfare to Chengdu, China" },
+  { label: "Visa", amount: 8000, description: "Student visa application and processing fees" },
+  { label: "Insurance", amount: 5000, description: "International travel and health insurance for the program duration" },
+  { label: "Miscellaneous", amount: 7000, description: "Airport transfers, documentation, and contingency costs" },
+];
+
+export const BUDGET_TOTAL = BUDGET_NEEDED.reduce((sum, item) => sum + item.amount, 0);
+
+export type CoveredItem = {
+  label: string;
+  description: string;
+};
+
+export const BUDGET_COVERED: CoveredItem[] = [
+  { label: "Accommodation", description: "Provided by SVCIT for the full exchange duration" },
+  { label: "Meals", description: "Daily meals covered by the host university" },
+  { label: "Local Transportation", description: "On-campus and local transport arranged by the host" },
+];
+
+export type Package = {
+  id: string;
+  name: string;
+  price: number;
+  tagline: string;
+  benefits: string[];
+  featured?: boolean;
+};
+
+export const PACKAGES: Package[] = [
+  {
+    id: "supporter",
+    name: "Supporter",
+    price: 2500,
+    tagline: "For those who back early conviction.",
+    benefits: ["Name listed on the Supporters Wall", "A personal thank-you note"],
+  },
+  {
+    id: "bronze",
+    name: "Bronze",
+    price: 5000,
+    tagline: "Early backing, publicly recognized.",
+    benefits: [
+      "Everything in Supporter",
+      "Name featured in the Partners section of this site",
+      "One journey update via email",
+    ],
+  },
+  {
+    id: "silver",
+    name: "Silver",
+    price: 10000,
+    tagline: "Visible support, tracked progress.",
+    benefits: [
+      "Everything in Bronze",
+      "Logo featured on the Partners section",
+      "Mid-journey progress report",
+    ],
+    featured: true,
+  },
+  {
+    id: "gold",
+    name: "Gold",
+    price: 20000,
+    tagline: "A featured seat in the journey.",
+    benefits: [
+      "Everything in Silver",
+      "Featured partner placement on the homepage",
+      "Detailed post-program report",
+      "Invitation to a virtual knowledge-sharing session",
+    ],
+  },
+  {
+    id: "platinum",
+    name: "Platinum",
+    price: 50000,
+    tagline: "Founding-partner level investment.",
+    benefits: [
+      "Everything in Gold",
+      "Top-tier \"Founding Partner\" placement",
+      "Dedicated LinkedIn appreciation post",
+      "Project acknowledgements in future work, where appropriate",
+      "A 1:1 call to discuss further collaboration",
+    ],
+  },
+];
+
+export type Faq = {
+  question: string;
+  answer: string;
+};
+
+export const FAQS: Faq[] = [
+  {
+    question: "Why are you seeking sponsorship?",
+    answer:
+      "The host university, SVCIT, is already covering accommodation, meals, and local transportation for the full exchange duration. The only remaining gap is international travel — flights, visa, and insurance. This page exists to close that specific, well-defined gap, not to fund the program itself.",
+  },
+  {
+    question: "Why should someone invest in you?",
+    answer:
+      "Because the track record is already visible: a national hackathon finale, a Top 10 placement among nearly 2,000 participants, and a competitive selection into an international exchange focused on IoT. Partnering here means backing an engineer early, before the rest of the market notices.",
+  },
+  {
+    question: "How will funds be used?",
+    answer:
+      "Every rupee raised goes directly toward international travel costs: flights, visa processing, and travel insurance. A full breakdown is available in the Budget Transparency section above, with nothing hidden and nothing padded.",
+  },
+  {
+    question: "What happens after China?",
+    answer:
+      "Partners receive a structured post-program report covering what was learned, built, and observed in China's IoT ecosystem — plus a knowledge-sharing session for higher-tier partners. The goal is for this exchange to directly inform future engineering projects, some of which partners will be invited to see first.",
+  },
+];
