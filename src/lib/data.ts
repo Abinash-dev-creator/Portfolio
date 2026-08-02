@@ -2,13 +2,13 @@
 
 export const CONTACT = {
   name: "Abinash Ray",
-  email: "abinash.ray@example.com", // TODO: replace with real email
-  phone: "+91 00000 00000", // TODO: replace with real phone number
-  linkedin: "https://linkedin.com/in/abinash-ray", // TODO: replace with real LinkedIn URL
-  github: "https://github.com/abinashray", // TODO: replace with real GitHub URL
+  email: "royabinash069@gmail.com",
+  phone: "+91 62909 25342",
+  linkedin: "https://www.linkedin.com/in/abinash-roy-b7457031a/",
+  github: "https://github.com/Abinash-dev-creator",
 };
 
-export const PORTRAIT_SRC = "/portrait.jpg"; // TODO: drop your photo into /public/portrait.jpg
+export const PORTRAIT_SRC = "/portrait.jpg";
 
 export const PROFILE = {
   name: "Abinash Ray",
@@ -25,6 +25,7 @@ export type JourneyChapter = {
   title: string;
   body: string[];
   message: string;
+  images?: string[];
 };
 
 export const JOURNEY: JourneyChapter[] = [
@@ -43,26 +44,37 @@ export const JOURNEY: JourneyChapter[] = [
   },
   {
     id: "chapter-02",
-    year: "2025",
+    year: "Early 2025",
     kicker: "Chapter 02",
-    title: "Building Real Solutions",
+    title: "Learning to Lead",
     body: [
-      "Participated in TechExpo at IIT Guwahati.",
-      "Built AI SoilBuddy — a budget-friendly autonomous rover for farmers, combining sensors and AI for real-time soil intelligence.",
-      "Selected Top 10 among nearly 2,000 participants.",
+      "After reaching the SIH 2024 Grand Finale in first year, wanted to contribute back to the student community rather than only competing in events.",
+      "Selected as Campus Ambassador — Kolkata Region — for Hack4Bihar 2025.",
+      "Worked closely with the Hack4Bihar team for nearly two months, visiting colleges across Kolkata to spread awareness about the hackathon ecosystem.",
+      "Conducted offline awareness sessions, explained the benefits of participating in hackathons, and encouraged students to turn ideas into real projects.",
+      "Connected with hundreds of engineering students and promoted a culture of innovation and hackathon participation.",
+      "Developed leadership, public speaking, community building, and communication skills beyond software development.",
     ],
-    message: "Building technology that solves real-world problems.",
+    message: "Leadership begins by helping others grow.",
+    images: [
+      "Campus Ambassador Certificate",
+      "College Visit Photo",
+      "Speaking Session Photo",
+      "Student Interaction Photo",
+    ],
   },
   {
     id: "chapter-03",
     year: "2025",
     kicker: "Chapter 03",
-    title: "Growth Through Community",
+    title: "Building Real Solutions",
     body: [
-      "Selected for MumbaiHacks, working alongside hundreds of builders from across the country.",
-      "Built new connections and expanded engineering perspective — including a meeting with Finance With Sharan.",
+      "Participated in TechExpo at IIT Guwahati, placing Top 10 among nearly 2,000 participants and gaining direct exposure to one of India's premier engineering institutes.",
+      "Built AI SoilBuddy — an affordable, automated rover for farmers, combining sensors and on-device AI for real-time soil intelligence.",
+      "Selected for MumbaiHacks, collaborating with talented developers and building a strong technical network.",
+      "Met Finance With Sharan (Sharad) at MumbaiHacks, with discussions spanning startups, finance, and innovation.",
     ],
-    message: "Growth through community.",
+    message: "Building ideas that create impact.",
   },
   {
     id: "chapter-04",

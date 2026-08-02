@@ -90,21 +90,41 @@ export function Hero({ hasPortrait }: { hasPortrait: boolean }) {
         </div>
 
         <div className="relative mx-auto w-full max-w-sm">
+          <div
+            aria-hidden
+            className="pointer-events-none absolute -inset-10 rounded-[40px] bg-[radial-gradient(closest-side,rgba(110,139,255,0.75),rgba(180,139,250,0.55)_50%,transparent_78%)] blur-[55px]"
+          />
+
           <motion.div
-            initial={{ opacity: 0, scale: 0.94 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-            className="glass relative aspect-[4/5] w-full overflow-hidden rounded-[2rem]"
+            initial={{ opacity: 0, scale: 0.94, y: 0 }}
+            animate={{ opacity: 1, scale: 1, y: [0, -3, 0] }}
+            transition={{
+              opacity: { duration: 0.8, delay: 0.2, ease: [0.16, 1, 0.3, 1] },
+              scale: { duration: 0.8, delay: 0.2, ease: [0.16, 1, 0.3, 1] },
+              y: { duration: 5, delay: 1, repeat: Infinity, ease: "easeInOut" },
+            }}
+            whileHover={{ y: -6, transition: { duration: 0.3, ease: "easeOut" } }}
+            className="group relative aspect-[4/5] w-full overflow-hidden rounded-[28px] border border-white/5 bg-black/40 shadow-[0_25px_60px_-20px_rgba(0,0,0,0.65)] backdrop-blur-xl transition-shadow duration-500 ease-out hover:shadow-[0_30px_70px_-15px_rgba(110,139,255,0.4)]"
           >
             {hasPortrait ? (
-              <Image
-                src={PORTRAIT_SRC}
-                alt={`${PROFILE.name}, ${PROFILE.degree} student`}
-                fill
-                priority
-                sizes="(min-width: 1024px) 24rem, 80vw"
-                className="object-cover"
-              />
+              <>
+                <Image
+                  src={PORTRAIT_SRC}
+                  alt=""
+                  aria-hidden="true"
+                  fill
+                  sizes="(min-width: 1024px) 24rem, 80vw"
+                  className="scale-150 object-cover object-[54%_10%] opacity-70 blur-[50px]"
+                />
+                <Image
+                  src={PORTRAIT_SRC}
+                  alt={`${PROFILE.name}, ${PROFILE.degree} student`}
+                  fill
+                  priority
+                  sizes="(min-width: 1024px) 24rem, 80vw"
+                  className="origin-[54%_12%] scale-[1.24] object-cover object-[54%_10%] transition-transform duration-500 ease-out [mask-image:radial-gradient(ellipse_64%_74%_at_54%_38%,black_58%,transparent_88%)] [-webkit-mask-image:radial-gradient(ellipse_64%_74%_at_54%_38%,black_58%,transparent_88%)] group-hover:scale-[1.277]"
+                />
+              </>
             ) : (
               <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-accent/25 via-bg-elevated to-accent-2/20">
                 <span className="font-mono text-7xl font-semibold text-ink-primary/90">

@@ -3,8 +3,16 @@
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { Award, Camera, Presentation, Users, type LucideIcon } from "lucide-react";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { JOURNEY } from "@/lib/data";
+
+const IMAGE_PLACEHOLDER_ICONS: Record<string, LucideIcon> = {
+  "Campus Ambassador Certificate": Award,
+  "College Visit Photo": Camera,
+  "Speaking Session Photo": Presentation,
+  "Student Interaction Photo": Users,
+};
 
 export function Journey() {
   const sectionRef = useRef<HTMLDivElement>(null);
@@ -124,6 +132,25 @@ export function Journey() {
                     </li>
                   ))}
                 </ul>
+
+                {chapter.images && (
+                  <div className="mt-6 grid max-w-2xl grid-cols-2 gap-3 sm:grid-cols-4">
+                    {chapter.images.map((label) => {
+                      const Icon = IMAGE_PLACEHOLDER_ICONS[label] ?? Camera;
+                      return (
+                        <div
+                          key={label}
+                          className="flex aspect-square flex-col items-center justify-center gap-2 rounded-xl border border-dashed border-border bg-surface p-3 text-center transition-colors hover:border-border-strong"
+                        >
+                          <Icon size={18} className="text-ink-muted" />
+                          <span className="text-[11px] leading-tight text-ink-muted">
+                            {label}
+                          </span>
+                        </div>
+                      );
+                    })}
+                  </div>
+                )}
 
                 <p className="mt-5 font-mono text-sm text-ink-muted">
                   “{chapter.message}”
