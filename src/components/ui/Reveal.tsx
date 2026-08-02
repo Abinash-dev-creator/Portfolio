@@ -55,15 +55,18 @@ export function RevealGroup({
 export function RevealItem({
   children,
   className,
+  hover = false,
 }: {
   children: ReactNode;
   className?: string;
+  hover?: boolean;
 }) {
   return (
     <motion.div
       className={className}
       variants={variants}
       transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+      whileHover={hover ? { y: -6, transition: { duration: 0.3, ease: "easeOut" } } : undefined}
     >
       {children}
     </motion.div>

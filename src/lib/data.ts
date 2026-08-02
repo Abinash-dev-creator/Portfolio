@@ -9,6 +9,7 @@ export const CONTACT = {
 };
 
 export const PORTRAIT_SRC = "/portrait.jpg";
+export const UPI_QR_SRC = "/upi-qr.jpg";
 
 export const PROFILE = {
   name: "Abinash Ray",
@@ -217,6 +218,7 @@ export type Package = {
   price: number;
   tagline: string;
   benefits: string[];
+  cta: string;
   featured?: boolean;
 };
 
@@ -225,57 +227,82 @@ export const PACKAGES: Package[] = [
     id: "supporter",
     name: "Supporter",
     price: 2500,
-    tagline: "For those who back early conviction.",
-    benefits: ["Name listed on the Supporters Wall", "A personal thank-you note"],
+    tagline: "Perfect for individuals who want to encourage young innovators.",
+    benefits: [
+      "Name listed in Supporters section (Optional)",
+      "Thank-you email",
+      "Journey updates after the exchange",
+    ],
+    cta: "Become a Supporter",
   },
   {
     id: "bronze",
-    name: "Bronze",
+    name: "Bronze Partner",
     price: 5000,
-    tagline: "Early backing, publicly recognized.",
+    tagline: "Help build the next chapter.",
     benefits: [
-      "Everything in Supporter",
-      "Name featured in the Partners section of this site",
-      "One journey update via email",
+      "Website acknowledgement",
+      "LinkedIn appreciation post",
+      "Journey updates",
+      "Digital appreciation certificate",
     ],
+    cta: "Become a Bronze Partner",
   },
   {
     id: "silver",
-    name: "Silver",
+    name: "Silver Partner",
     price: 10000,
-    tagline: "Visible support, tracked progress.",
+    tagline: "Support innovation at an international level.",
     benefits: [
-      "Everything in Bronze",
-      "Logo featured on the Partners section",
-      "Mid-journey progress report",
+      "Featured acknowledgement on website",
+      "LinkedIn appreciation",
+      "Digital appreciation certificate",
+      "Post-program summary report",
+      "Priority project updates",
     ],
-    featured: true,
+    cta: "Become a Silver Partner",
   },
   {
     id: "gold",
-    name: "Gold",
+    name: "Gold Partner",
     price: 20000,
-    tagline: "A featured seat in the journey.",
+    tagline: "Become an official journey partner.",
     benefits: [
-      "Everything in Silver",
-      "Featured partner placement on the homepage",
-      "Detailed post-program report",
-      "Invitation to a virtual knowledge-sharing session",
+      "Featured partner recognition",
+      "Website logo (if organization)",
+      "LinkedIn feature",
+      "Appreciation certificate",
+      "Post-exchange presentation invitation",
+      "Direct thank-you message",
     ],
+    cta: "Become a Gold Partner",
+    featured: true,
   },
   {
     id: "platinum",
-    name: "Platinum",
+    name: "Platinum Partner",
     price: 50000,
-    tagline: "Founding-partner level investment.",
+    tagline: "Power the complete international journey.",
     benefits: [
-      "Everything in Gold",
-      "Top-tier \"Founding Partner\" placement",
-      "Dedicated LinkedIn appreciation post",
-      "Project acknowledgements in future work, where appropriate",
-      "A 1:1 call to discuss further collaboration",
+      "Primary Partner recognition",
+      "Logo featured prominently on website",
+      "Featured LinkedIn appreciation",
+      "Post-exchange knowledge sharing session",
+      "Complete journey report",
+      "Lifetime recognition on this project page",
     ],
+    cta: "Become a Platinum Partner",
   },
+];
+
+export const UPI_ID = "rayabinash7@ibl";
+
+export const CONTRIBUTION_USES: string[] = [
+  "Flights",
+  "Visa",
+  "Travel Insurance",
+  "Airport Transfers",
+  "Emergency Travel Expenses",
 ];
 
 export type Faq = {
